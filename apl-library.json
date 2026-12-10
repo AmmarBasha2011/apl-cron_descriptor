@@ -3,7 +3,7 @@
  "package": "cron_descriptor",
  "version": "1.0.0",
  "title": "مكتبة cron_descriptor للغة APL",
- "description": "مكتبة cron_descriptor للغة APL. كلمات عربية للغة APL تلف حزمة cron_descriptor.",
+ "description": "تحويل تعبيرات cron إلى نص مقروء بأسماء عربية: الحقول الناقصة وأخطاء التنسيق.",
  "entry": "cron_descriptor_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
